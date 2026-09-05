@@ -66,6 +66,8 @@ Para rever o comprovante original, clique no emoji da categoria. Caso algum regi
 
 ## 📸 Preview
 
+Acesse: https://gasto-na-foto-blush.vercel.app/
+
 <img src="img/imagem do projeto.png" alt="imagem do projeto">
 
 ## Dados e privacidade
